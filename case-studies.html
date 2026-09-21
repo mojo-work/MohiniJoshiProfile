@@ -2,20 +2,19 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <title>Case Studies | Mohini Prafulla Joshi</title>
+  <title>AI, Data, Product & QA Work | Mohini Prafulla Joshi</title>
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Product Management case studies by Mohini Prafulla Joshi." />
+  <meta name="description" content="Selected AI, data, product, research, and QA work by Mohini Prafulla Joshi." />
   <link rel="stylesheet" href="styles.css" />
   <link rel="stylesheet" href="case-studies.css" />
 </head>
 <body>
   <div class="page-shell" id="top">
-    <!-- NAVBAR -->
     <header class="nav">
       <div class="nav-inner">
         <a class="brand" href="index.html" aria-label="Home">
           <span class="brand-badge">MJ</span>
-          <span>Product · Data · CX</span>
+          <span>AI · Data · Product · QA</span>
         </a>
         <nav class="nav-links">
           <a class="nav-link primary" href="case-studies.html">Case Studies</a>
@@ -31,33 +30,86 @@
     <main class="case-page">
       <section class="section">
         <div class="section-header">
-          <h1 class="case-h1">Product Management Case Studies</h1>
-          <p class="section-subtitle">Selected work — written from my resume outcomes</p>
+          <h1 class="case-h1">AI, Data, Product & QA Work</h1>
+          <p class="section-subtitle">Selected work aligned to my current resume</p>
         </div>
 
         <p class="case-lede">
-          A few representative projects showing how I work across support, data quality, reporting, and delivery.
+          Representative work across agentic AI, cloud/data engineering, analytics, product support, research, and quality assurance.
           Details are generalized where needed to protect confidentiality.
         </p>
 
-        <div class="section-grid two-cols" style="margin-top: 14px;">
+        <div class="case-section">
+          <h2>Featured AI Project Work</h2>
+        </div>
+        <div class="section-grid" style="margin-top: 10px;">
+          <a class="experience-item case-card-link" href="index.html#ai-change-manager">
+            <header class="experience-heading">
+              <div>
+                <h2 class="role">Change Manager / Supersedure AI Agent</h2>
+                <p class="company">Python · LangGraph · Ollama · Flask · React · Entra ID · mock Teamcenter</p>
+              </div>
+            </header>
+            <div class="exp-meta">
+              <span>🤖 Agentic workflow</span><span>🔐 Authentication</span><span>🧩 Workflow orchestration</span>
+            </div>
+            <ul class="exp-list">
+              <li>Parses ECN/supersedure requests and validates impacted/solution items.</li>
+              <li>Separates AI parsing, orchestration, authentication, and mock backend actions.</li>
+            </ul>
+          </a>
+
+          <a class="experience-item case-card-link" href="index.html#snowflake-rds">
+            <header class="experience-heading">
+              <div>
+                <h2 class="role">Snowflake-to-AWS RDS Glue Pipeline</h2>
+                <p class="company">AWS Glue · S3 · Secrets Manager · Terraform · Snowflake · PostgreSQL · Python</p>
+              </div>
+            </header>
+            <div class="exp-meta">
+              <span>☁️ Cloud ETL</span><span>🔑 Secure secrets</span><span>🗄️ Data pipeline</span>
+            </div>
+            <ul class="exp-list">
+              <li>Designed Snowflake-to-RDS loading with IAM roles, JDBC, CloudWatch, and deployment scripts.</li>
+              <li>Tested RSA key-pair connectivity and secure credential retrieval.</li>
+            </ul>
+          </a>
+
+          <a class="experience-item case-card-link" href="index.html#entra-dashboard">
+            <header class="experience-heading">
+              <div>
+                <h2 class="role">Microsoft Entra ID Auth Dashboard</h2>
+                <p class="company">Azure / Entra ID · MSAL · Flask · React · Microsoft Graph</p>
+              </div>
+            </header>
+            <div class="exp-meta">
+              <span>🔐 Secure sign-in</span><span>🪪 Token exchange</span><span>🧭 Protected APIs</span>
+            </div>
+            <ul class="exp-list">
+              <li>Implemented secure sign-in, token exchange, profile retrieval, logout, and session-based access control.</li>
+            </ul>
+          </a>
+        </div>
+
+        <div class="case-section">
+          <h2>Experience & Research Case Studies</h2>
+        </div>
+        <div class="section-grid two-cols" style="margin-top: 10px;">
           <a class="experience-item case-card-link" href="case-studies/rebecca-everlene.html">
             <header class="experience-heading">
               <div>
-                <h2 class="role">Medication Adherence App — Support-to-Insights</h2>
-                <p class="company">Rebecca Everlene Trust Co. · Product Manager</p>
+                <h2 class="role">Client Data Quality & Product Support</h2>
+                <p class="company">Rebecca Everlene Trust Co. · Product & Quality Assurance Analyst</p>
               </div>
-              <span class="meta-badge">Aug 2024 – Present</span>
+              <span class="meta-badge">Aug 2024</span>
             </header>
             <div class="exp-meta">
-              <span>🧩 Onboarding & support workflows</span>
-              <span>📊 Power BI insights</span>
-              <span>🔒 Compliance</span>
+              <span>📋 Data verification</span><span>💬 Support workflows</span><span>📊 Analysis</span>
             </div>
             <ul class="exp-list">
-              <li>Triaged client issues, captured steps-to-reproduce, and coordinated resolutions.</li>
-              <li>Verified and tracked client-submitted enrollment data to reduce onboarding errors.</li>
-              <li>Built lightweight dashboards from Excel/CSV exports to spot recurring friction.</li>
+              <li>Verified 100+ client records weekly and improved accuracy by ~20%.</li>
+              <li>Resolved 50+ daily inquiries through Slack and Monday.com.</li>
+              <li>Gathered requirements and reduced incomplete submissions by ~30%.</li>
             </ul>
           </a>
 
@@ -65,87 +117,70 @@
             <header class="experience-heading">
               <div>
                 <h2 class="role">Transportation Data Quality & KPI Dashboards</h2>
-                <p class="company">UNC Charlotte (NCDOT) · Product Data & Project Lead</p>
+                <p class="company">UNC Charlotte · Data Engineer & Research Assistant</p>
               </div>
               <span class="meta-badge">Sep 2022 – Aug 2024</span>
             </header>
             <div class="exp-meta">
-              <span>📈 KPI visualization</span>
-              <span>🧹 Data QA</span>
-              <span>🤝 Stakeholder alignment</span>
+              <span>📈 Power BI</span><span>🧹 Data analysis</span><span>🤝 City/NCDOT stakeholders</span>
             </div>
             <ul class="exp-list">
-              <li>Resolved data mismatches by coordinating internal/external stakeholders.</li>
-              <li>Built interactive Power BI dashboards to visualize KPIs and trends.</li>
-              <li>Reduced manual reporting time by <strong>45%</strong> through automation and better visibility.</li>
+              <li>Built Power BI dashboard and KPI views for non-technical stakeholders.</li>
+              <li>Analyzed datasets with Python, SQL, Excel, and Power BI.</li>
+              <li>Reduced stakeholder data inconsistencies by ~25%.</li>
             </ul>
           </a>
 
           <a class="experience-item case-card-link" href="case-studies/hsbc-digital-onboarding.html">
             <header class="experience-heading">
               <div>
-                <h2 class="role">Digital Onboarding — Issue Reduction & QA Ops</h2>
-                <p class="company">HSBC Software Dev Pvt Ltd · Associate PM & QA Manager</p>
+                <h2 class="role">QA Validation & Defect Reduction</h2>
+                <p class="company">HSBC Software Dev Pvt Ltd · Associate Quality Assurance Engineer</p>
               </div>
               <span class="meta-badge">Jul 2019 – Jul 2022</span>
             </header>
             <div class="exp-meta">
-              <span>✅ QA & audit readiness</span>
-              <span>🧾 Documentation</span>
-              <span>🏃 Agile delivery</span>
+              <span>✅ Regression & UAT</span><span>🧪 Tricentis TOSCA</span><span>🖥️ Mainframe testing</span>
             </div>
             <ul class="exp-list">
-              <li>Partnered with cross-functional teams to resolve access/submission and reporting issues.</li>
-              <li>Maintained QA logs and improved traceability for testing and internal reviews.</li>
-              <li>Coordinated delivery via JIRA/Confluence with strong documentation discipline.</li>
+              <li>Executed regression, UAT, QA validation, and data accuracy checks.</li>
+              <li>Maintained QA logs in Jira, TOSCA, Word, and Excel.</li>
+              <li>Helped reduce recurring submission/reporting errors by ~25%.</li>
             </ul>
           </a>
 
           <a class="experience-item case-card-link" href="case-studies/wifi-mobility-analytics.html">
             <header class="experience-heading">
               <div>
-                <h2 class="role">Urban Mobility Analytics — Wi‑Fi Logs Framework</h2>
-                <p class="company">Publication · Elsevier (ScienceDirect)</p>
+                <h2 class="role">Wi-Fi Log Data Mobility Analysis</h2>
+                <p class="company">Publication · Elsevier, Travel Behavior and Society</p>
               </div>
               <span class="meta-badge">2025</span>
             </header>
             <div class="exp-meta">
-              <span>🧠 Research-to-product thinking</span>
-              <span>🗺️ Spatio-temporal analytics</span>
-              <span>🏙️ Smart cities</span>
+              <span>🧠 Research analysis</span><span>📡 Wi-Fi log data</span><span>📄 Publication</span>
             </div>
             <ul class="exp-list">
-              <li>Designed a hierarchical processing framework for Wi‑Fi log data.</li>
-              <li>Ran mobility analyses across three NC communities to extract actionable patterns.</li>
-              <li>Published the findings in a peer-reviewed journal.</li>
+              <li>Published research focused on mobility analysis using Wi-Fi log data.</li>
+              <li>Supported research and dashboard deliverables while maintaining privacy-focused data practices.</li>
             </ul>
           </a>
         </div>
 
         <div class="case-actions">
-          <a class="btn btn-primary" href="Resume_Mohini_Joshi.pdf" target="_blank">
-            <span class="btn-icon">⬇️</span>
-            <span>Download Resume</span>
-          </a>
-          <a class="btn btn-ghost" href="index.html#top">
-            <span class="btn-icon">🏠</span>
-            <span>Back to Home</span>
-          </a>
+          <a class="btn btn-primary" href="Resume_Mohini_Joshi.pdf" target="_blank"><span class="btn-icon">⬇️</span><span>Download Resume</span></a>
+          <a class="btn btn-ghost" href="index.html#top"><span class="btn-icon">🏠</span><span>Back to Home</span></a>
         </div>
       </section>
     </main>
 
     <footer>
       <div class="footer-inner">
-        <p>
-          © <span id="year"></span> Mohini Prafulla Joshi · Built for GitHub Pages
-        </p>
+        <p>© <span id="year"></span> Mohini Prafulla Joshi · Built for GitHub Pages</p>
         <div class="footer-links">
           <a href="#top">Back to top</a>
           <a href="mailto:mohinirk17@gmail.com">Email</a>
-          <a href="https://www.linkedin.com/in/mohinipjoshi/" target="_blank" rel="noreferrer">
-            LinkedIn
-          </a>
+          <a href="https://www.linkedin.com/in/mohinipjoshi/" target="_blank" rel="noreferrer">LinkedIn</a>
         </div>
       </div>
     </footer>
